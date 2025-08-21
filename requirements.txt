@@ -1,0 +1,24 @@
+# Pokémon Analytics Tool - Essential Dependencies
+
+# Streamlit Web Framework
+streamlit>=1.28.0
+
+# Data Science & Analytics
+pandas>=2.2.0
+numpy>=1.26.0
+
+# Data Visualization
+plotly>=5.17.0
+
+# Database
+sqlite3
+
+# API & Web Scraping
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+
+# Environment Management
+python-dotenv>=1.0.0
+
+# Testing (optional)
+pytest>=7.0.0

@@ -1,0 +1,3 @@
+@echo off
+echo Starting Pokemon Analytics Dashboard...
+streamlit run Home.py

@@ -1,0 +1,68 @@
+============================================================
+POKEFRESH TEST RESULTS
+============================================================
+Timestamp: 2025-08-19 21:53:08
+Execution Time: 3.16 seconds
+Total Test Suites: 4
+Passed: 4
+Failed: 0
+Success Rate: 100.0%
+============================================================
+
+DETAILED OUTPUT:
+------------------------------------------------------------
+
+Data Loading Tests
+==================
+Running basic data loading tests...
+
+[PASS] Database file exists
+[PASS] Database connection successful, found 11 tables
+[PASS] Data loaded successfully:
+  - 151 Pokemon
+  - 114 Abilities
+  - 171 Moves
+[PASS] Pokemon data structure is correct
+[PASS] Gen 1 Pokemon count is reasonable: 151
+
+Test Results: 5 passed, 0 failed
+
+Team Analyzer Tests
+===================
+Running team analyzer tests...
+
+[PASS] TeamAnalyzer initialized successfully
+  Note: Coverage analysis field not found, but analysis completed
+[PASS] Single Pokemon analysis successful (score: 60.0)
+[PASS] Full team analysis successful (score: 60.0)
+[PASS] Pokemon lookup successful for 4 Pokemon
+[PASS] Invalid Pokemon 'notapokemon' handled gracefully
+[PASS] Invalid Pokemon 'fakemon' handled gracefully
+[PASS] Invalid Pokemon '' handled gracefully
+[PASS] Analysis completed (move recommendations not checked)
+
+Test Results: 6 passed, 0 failed
+
+Utility Tests
+=============
+Running utility function tests...
+
+[PASS] App styles function working correctly
+[PASS] Successfully imported utils.common.load_pokemon_data
+[PASS] Successfully imported utils.common.get_app_styles
+[PASS] Database accessible at C:\Users\girii\OneDrive\Documents\pokefresh\pokefresh.db (819,200 bytes)
+[PASS] Project structure verified (6 key paths found)
+[PASS] Configuration module not required for basic functionality
+
+Test Results: 5 passed, 0 failed
+
+Performance Tests
+=================
+Running performance tests...
+
+[PASS] Data loading completed in 0.001 seconds
+[PASS] Team analysis completed in 0.130 seconds
+[PASS] Multiple analyses completed in 1.488 seconds (avg: 0.496s per team)
+[PASS] First load: 0.001s, Second load (cached): 0.001s
+
+Test Results: 4 passed, 0 failed

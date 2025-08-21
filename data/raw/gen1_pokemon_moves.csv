@@ -1,0 +1,339 @@
+id,name,type,power,pp,accuracy,priority,damage_class,effect_id,effect_chance,target,generation,effect_text
+14,swords-dance,normal,,20,,0,status,,,user,1,Raises the user's Attack by two stages.
+15,cut,normal,50.0,30,95.0,0,physical,,,selected-pokemon,1,Inflicts regular damage.
+22,vine-whip,grass,45.0,25,100.0,0,physical,,,selected-pokemon,1,Inflicts regular damage.
+33,tackle,normal,40.0,35,100.0,0,physical,,,selected-pokemon,1,Inflicts regular damage.
+34,body-slam,normal,85.0,15,100.0,0,physical,,30.0,selected-pokemon,1,Inflicts regular damage.  Has a 30% chance to paralyze the target.
+36,take-down,normal,90.0,20,85.0,0,physical,,,selected-pokemon,1,Inflicts regular damage.  User takes 1/4 the damage it inflicts in recoil.
+38,double-edge,normal,120.0,15,100.0,0,physical,,,selected-pokemon,1,Inflicts regular damage.  User takes 1/3 the damage it inflicts in recoil.
+45,growl,normal,,40,100.0,0,status,,,all-opponents,1,Lowers the target's Attack by one stage.
+72,mega-drain,grass,40.0,15,100.0,0,special,,,selected-pokemon,1,Inflicts regular damage.  Drains half the damage inflicted to heal the user.
+73,leech-seed,grass,,10,90.0,0,status,,,selected-pokemon,1,"Plants a seed on the target that drains 1/8 of its max HP at the end of every turn and heals the user for the amount taken.  Has no effect on grass Pokémon.  The seed remains until the target leaves the field.
+
+The user takes damage instead of being healed if the target has liquid ooze.
+
+rapid spin will remove this effect.
+
+This effect is passed on by baton pass."
+74,growth,normal,,20,,0,status,,,user,1,"Raises the user's Attack and Special Attack by one stage each.  During sunny day, raises both stats by two stages."
+75,razor-leaf,grass,55.0,25,95.0,0,physical,,,all-opponents,1,Inflicts regular damage.  User's critical hit rate is one level higher when using this move.
+76,solar-beam,grass,120.0,10,100.0,0,special,,,selected-pokemon,1,"Inflicts regular damage.  User charges for one turn before attacking.
+
+During sunny day, the charge turn is skipped.
+
+During hail, rain dance, or sandstorm, power is halved.
+
+This move cannot be selected by sleep talk."
+77,poison-powder,poison,,35,75.0,0,status,,,selected-pokemon,1,Poisons the target.
+79,sleep-powder,grass,,15,75.0,0,status,,,selected-pokemon,1,Puts the target to sleep.
+92,toxic,poison,,10,90.0,0,status,,,selected-pokemon,1,Badly poisons the target.  Never misses when used by a poison-type Pokémon.
+99,rage,normal,20.0,20,100.0,0,physical,,,selected-pokemon,1,"Inflicts regular damage.  Every time the user is hit after it uses this move but before its next action, its Attack raises by one stage."
+102,mimic,normal,,10,,0,status,,,selected-pokemon,1,"This move is replaced by the target's last successfully used move, and its PP changes to 5.  If the target hasn't used a move since entering the field, if it tried to use a move this turn and failed, or if the user already knows the targeted move, this move will fail.  This effect vanishes when the user leaves the field.
+
+If chatter, metronome, mimic, sketch, or struggle is selected, this move will fail.
+
+This move cannot be copied by mirror move, nor selected by assist or metronome, nor forced by encore."
+104,double-team,normal,,15,,0,status,,,user,1,Raises the user's evasion by one stage.
+115,reflect,psychic,,20,,0,status,,,users-field,1,"Erects a barrier around the user's side of the field that reduces damage from physical attacks by half for five turns.  In double battles, the reduction is 1/3.  Critical hits are not affected by the barrier.
+
+If the user is holding light clay, the barrier lasts for eight turns.
+
+brick break or defog used by an opponent will destroy the barrier."
+117,bide,normal,,10,,1,physical,,,user,1,"User waits for two turns.  On the second turn, the user inflicts twice the damage it accumulated on the last Pokémon to hit it.  Damage inflicted is typeless.
+
+This move cannot be selected by sleep talk."
+156,rest,psychic,,5,,0,status,,,user,1,"User falls to sleep and immediately regains all its HP.  If the user has another major status effect, sleep will replace it.  The user will always wake up after two turns, or one turn with early bird.
+
+This move fails if the Pokémon cannot fall asleep due to uproar, insomnia, or vital spirit.  It also fails if the Pokémon is at full health or is already asleep."
+164,substitute,normal,,10,,0,status,,,user,1,"Transfers 1/4 the user's max HP into a doll that absorbs damage and causes most negative move effects to fail.  If the user leaves the field, the doll will vanish.  If the user cannot pay the HP cost, this move will fail.
+
+The doll takes damage as normal, using the user's stats and types, and will break when its HP reaches zero.  Self-inflicted damage from confusion or recoil is not absorbed.  Healing effects from opponents ignore the doll and heal the user as normal.  Moves that work based on the user's HP still do so; the doll's HP does not influence any move.
+
+The doll will block major status effects, confusion, and flinching.  The effects of smelling salts and wake up slap do not trigger against a doll, even if the Pokémon behind the doll has the appropriate major status effect.  Multi-turn trapping moves like wrap will hit the doll for their regular damage, but the multi-turn trapping and damage effects will not activate.
+
+Moves blocked or damage absorbed by the doll do not count as hitting the user or inflicting damage for any effects that respond to such, e.g., avalanche, counter, or a rowap berry.  magic coat still works as normal, even against moves the doll would block.  Opposing Pokémon that damage the doll with a leech move like absorb are healed as normal.
+
+It will also block acupressure, block, the curse effect of curse, dream eater, embargo, flatter, gastro acid, grudge, heal block, leech seed, lock on, mean look, mimic, mind reader, nightmare, pain split, psycho shift, spider web, sketch, swagger, switcheroo, trick, worry seed, and yawn.  A Pokémon affected by yawn before summoning the doll will still fall to sleep.
+
+The doll blocks intimidate, but all other abilities act as though the doll did not exist.  If the user has an ability that absorbs moves of a certain type for HP (such as volt absorb absorbing thunder wave), such moves will not be blocked.
+
+life orb and berries that cause confusion still work as normal, but their respective HP loss and confusion are absorbed/blocked by the doll.
+
+The user is still vulnerable to damage inflicted when entering or leaving the field, such as by pursuit or spikes; however, the doll will block the poison effect of toxic spikes.
+
+The doll is passed on by baton pass.  It keeps its existing HP, but uses the replacement Pokémon's stats and types for damage calculation.
+
+All other effects work as normal."
+63,hyper-beam,normal,150.0,5,90.0,0,special,,,selected-pokemon,1,"Inflicts regular damage.  User loses its next turn to ""recharge"", and cannot attack or switch out during that turn."
+5,mega-punch,normal,80.0,20,85.0,0,physical,,,selected-pokemon,1,Inflicts regular damage.
+10,scratch,normal,40.0,35,100.0,0,physical,,,selected-pokemon,1,Inflicts regular damage.
+25,mega-kick,normal,120.0,5,75.0,0,physical,,,selected-pokemon,1,Inflicts regular damage.
+43,leer,normal,,30,100.0,0,status,,100.0,all-opponents,1,Lowers the target's Defense by one stage.
+52,ember,fire,40.0,25,100.0,0,special,,10.0,selected-pokemon,1,Inflicts regular damage.  Has a 10% chance to burn the target.
+53,flamethrower,fire,90.0,15,100.0,0,special,,10.0,selected-pokemon,1,Inflicts regular damage.  Has a 10% chance to burn the target.
+66,submission,fighting,80.0,20,80.0,0,physical,,,selected-pokemon,1,Inflicts regular damage.  User takes 1/4 the damage it inflicts in recoil.
+68,counter,fighting,,20,100.0,-5,physical,,,specific-move,1,"Targets the last opposing Pokémon to hit the user with a physical move this turn.  Inflicts twice the damage that move did to the user.  If there is no eligible target, this move will fail.  Type immunity applies, but other type effects are ignored.
+
+This move cannot be copied by mirror move, nor selected by assist or metronome."
+69,seismic-toss,fighting,,20,100.0,0,physical,,,selected-pokemon,1,"Inflicts damage equal to the user's level.  Type immunity applies, but other type effects are ignored."
+70,strength,normal,80.0,15,100.0,0,physical,,,selected-pokemon,1,Inflicts regular damage.
+82,dragon-rage,dragon,,10,100.0,0,special,,,selected-pokemon,1,Inflicts exactly 40 damage.
+83,fire-spin,fire,35.0,15,85.0,0,special,,100.0,selected-pokemon,1,"Inflicts regular damage.  For the next 2–5 turns, the target cannot leave the field and is damaged for 1/16 its max HP at the end of each turn.  The user continues to use other moves during this time.  If the user leaves the field, this effect ends.
+
+Has a 3/8 chance each to hit 2 or 3 times, and a 1/8 chance each to hit 4 or 5 times.  Averages to 3 hits per use.
+
+rapid spin cancels this effect."
+91,dig,ground,80.0,10,100.0,0,physical,,,selected-pokemon,1,"Inflicts regular damage.  User digs underground for one turn, becoming immune to attack, and hits on the second turn.
+
+During the immune turn, earthquake, fissure, and magnitude still hit the user normally, and their power is doubled if appropriate.
+
+The user may be hit during its immune turn if under the effect of lock on, mind reader, or no guard.
+
+This move cannot be selected by sleep talk."
+126,fire-blast,fire,110.0,5,85.0,0,special,,10.0,selected-pokemon,1,Inflicts regular damage.  Has a 10% chance to burn the target.
+129,swift,normal,60.0,20,,0,special,,,all-opponents,1,Inflicts regular damage.  Ignores accuracy and evasion modifiers.
+130,skull-bash,normal,130.0,10,100.0,0,physical,,100.0,selected-pokemon,1,"Inflicts regular damage.  Raises the user's Defense by one stage.  User then charges for one turn before attacking.
+
+This move cannot be selected by sleep talk."
+163,slash,normal,70.0,20,100.0,0,physical,,,selected-pokemon,1,Inflicts regular damage.  User's critical hit rate is one level higher when using this move.
+19,fly,flying,90.0,15,95.0,0,physical,,,selected-pokemon,1,"Inflicts regular damage.  User flies high into the air for one turn, becoming immune to attack, and hits on the second turn.
+
+During the immune turn, gust, hurricane, sky uppercut, smack down, thunder, twister, and whirlwind still hit the user normally.  gust and twister also have double power against the user.
+
+The damage from hail and sandstorm still applies during the immune turn.
+
+The user may be hit during its immune turn if under the effect of lock on, mind reader, or no guard.
+
+This move cannot be used while gravity is in effect.
+
+This move cannot be selected by sleep talk."
+89,earthquake,ground,100.0,10,100.0,0,physical,,,all-other-pokemon,1,"Inflicts regular damage.
+
+If the target is in the first turn of dig, this move will hit with double power."
+90,fissure,ground,,5,30.0,0,physical,,,selected-pokemon,1,"Inflicts damage equal to the target's max HP.  Ignores accuracy and evasion modifiers.  This move's accuracy is 30% plus 1% for each level the user is higher than the target.  If the user is a lower level than the target, this move will fail.
+
+Because this move inflicts a specific and finite amount of damage, endure still prevents the target from fainting.
+
+The effects of lock on, mind reader, and no guard still apply, as long as the user is equal or higher level than the target.  However, they will not give this move a chance to break through detect or protect."
+39,tail-whip,normal,,30,100.0,0,status,,,all-opponents,1,Lowers the target's Defense by one stage.
+44,bite,dark,60.0,25,100.0,0,physical,,30.0,selected-pokemon,1,Inflicts regular damage.  Has a 30% chance to make the target flinch.
+55,water-gun,water,40.0,25,100.0,0,special,,,selected-pokemon,1,Inflicts regular damage.
+56,hydro-pump,water,110.0,5,80.0,0,special,,,selected-pokemon,1,Inflicts regular damage.
+57,surf,water,90.0,15,100.0,0,special,,,all-other-pokemon,1,"Inflicts regular damage.
+
+If the target is in the first turn of dive, this move will hit with double power."
+58,ice-beam,ice,90.0,10,100.0,0,special,,10.0,selected-pokemon,1,Inflicts regular damage.  Has a 10% chance to freeze the target.
+59,blizzard,ice,110.0,5,70.0,0,special,,10.0,all-opponents,1,"Inflicts regular damage.  Has a 10% chance to freeze the target.
+
+During hail, this move has 100% accuracy.  It also has a (100 - accuracy)% chance to break through the protection of protect and detect."
+61,bubble-beam,water,65.0,20,100.0,0,special,,10.0,selected-pokemon,1,Inflicts regular damage.  Has a 10% chance to lower the target's Speed by one stage.
+110,withdraw,water,,40,,0,status,,,user,1,Raises the user's Defense by one stage.
+145,bubble,water,40.0,30,100.0,0,special,,10.0,all-opponents,1,Inflicts regular damage.  Has a 10% chance to lower the target's Speed by one stage.
+81,string-shot,bug,,40,95.0,0,status,,,all-opponents,1,Lowers the target's Speed by two stages.
+106,harden,normal,,30,,0,status,,,user,1,Raises the user's Defense by one stage.
+13,razor-wind,normal,80.0,10,100.0,0,special,,,all-opponents,1,"Inflicts regular damage.  User's critical hit rate is one level higher when using this move.  User charges for one turn before attacking.
+
+This move cannot be selected by sleep talk."
+16,gust,flying,40.0,35,100.0,0,special,,,selected-pokemon,1,"Inflicts regular damage.
+
+If the target is under the effect of bounce, fly, or sky drop, this move will hit with double power."
+18,whirlwind,normal,,20,,-6,status,,,selected-pokemon,1,"Switches the target out for another of its trainer's Pokémon selected at random.  Wild battles end immediately.
+
+Doesn't affect Pokémon with suction cups or under the effect of ingrain."
+48,supersonic,normal,,20,55.0,0,status,,,selected-pokemon,1,Confuses the target.
+60,psybeam,psychic,65.0,20,100.0,0,special,,10.0,selected-pokemon,1,Inflicts regular damage.  Has a 10% chance to confuse the target.
+78,stun-spore,grass,,30,75.0,0,status,,,selected-pokemon,1,Paralyzes the target.
+93,confusion,psychic,50.0,25,100.0,0,special,,10.0,selected-pokemon,1,Inflicts regular damage.  Has a 10% chance to confuse the target.
+94,psychic,psychic,90.0,10,100.0,0,special,,10.0,selected-pokemon,1,Inflicts regular damage.  Has a 10% chance to lower the target's Special Defense by one stage.
+100,teleport,psychic,,20,,-6,status,,,user,1,Does nothing.  Wild battles end immediately.
+148,flash,normal,,20,100.0,0,status,,,selected-pokemon,1,Lowers the target's accuracy by one stage.
+149,psywave,psychic,,15,100.0,0,special,,,selected-pokemon,1,"Inflicts typeless damage between 50% and 150% of the user's level, selected at random in increments of 10%."
+40,poison-sting,poison,15.0,35,100.0,0,physical,,30.0,selected-pokemon,1,Inflicts regular damage.  Has a 30% chance to poison the target.
+31,fury-attack,normal,15.0,20,85.0,0,physical,,,selected-pokemon,1,"Inflicts regular damage.  Hits 2–5 times in one turn.
+
+Has a 3/8 chance each to hit 2 or 3 times, and a 1/8 chance each to hit 4 or 5 times.  Averages to 3 hits per use."
+41,twineedle,bug,25.0,20,100.0,0,physical,,20.0,selected-pokemon,1,Inflicts regular damage.  Hits twice in the same turn.  Has a 20% chance to poison the target.
+42,pin-missile,bug,25.0,20,95.0,0,physical,,,selected-pokemon,1,"Inflicts regular damage.  Hits 2–5 times in one turn.
+
+Has a 3/8 chance each to hit 2 or 3 times, and a 1/8 chance each to hit 4 or 5 times.  Averages to 3 hits per use."
+97,agility,psychic,,30,,0,status,,,user,1,Raises the user's Speed by two stages.
+116,focus-energy,normal,,30,,0,status,,,user,1,"User's critical hit rate is two levels higher until it leaves the field.  If the user has already used focus energy since entering the field, this move will fail.
+
+This effect is passed on by baton pass."
+17,wing-attack,flying,60.0,35,100.0,0,physical,,,selected-pokemon,1,Inflicts regular damage.
+28,sand-attack,ground,,15,100.0,0,status,,,selected-pokemon,1,Lowers the target's accuracy by one stage.
+98,quick-attack,normal,40.0,30,100.0,1,physical,,,selected-pokemon,1,Inflicts regular damage.
+119,mirror-move,flying,,20,,0,status,,,selected-pokemon,1,"Uses the last move targeted at the user by a Pokémon still on the field.  A move counts as targeting the user even if it hit multiple Pokémon, as long as the user was one of them; however, moves targeting the field itself do not count.  If the user has not been targeted by an appropriate move since entering the field, or if no Pokémon that targeted the user remains on the field, this move will fail.
+
+Moves that failed, missed, had no effect, or were blocked are still copied.
+
+Assist moves, time-delayed moves, “meta” moves that operate on other moves/Pokémon/abilities, and some other special moves cannot be copied and are ignored; if the last move to hit the user was such a move, the previous move will be used instead.  The full list of ignored moves is: acid armor, acupressure, after you, agility, ally switch, amnesia, aqua ring, aromatherapy, aromatic mist, assist, autotomize, barrier, baton pass, belch, belly drum, bide, bulk up, calm mind, camouflage, celebrate, charge, coil, conversion, conversion 2, copycat, cosmic power, cotton guard, counter, crafty shield, curse, defend order, defense curl, destiny bond, detect, doom desire, double team, dragon dance, electric terrain, endure, final gambit, flower shield, focus energy, focus punch, follow me, future sight, geomancy, grassy terrain, gravity, growth, grudge, guard split, hail, happy hour, harden, haze, heal bell, heal order, heal pulse, healing wish, helping hand, hold hands, hone claws, howl, imprison, ingrain, ion deluge, iron defense, kings shield, light screen, lucky chant, lunar dance, magic coat, magnet rise, magnetic flux, mat block, me first, meditate, metronome, milk drink, mimic, minimize, mirror coat, mirror move, mist, misty terrain, moonlight, morning sun, mud sport, nasty plot, nature power, perish song, power split, power trick, protect, psych up, quick guard, quiver dance, rage powder, rain dance, recover, recycle, reflect, reflect type, refresh, rest, rock polish, role play, roost, rototiller, safeguard, sandstorm, shadow blast, shadow bolt, shadow half, shadow rush, shadow shed, shadow sky, shadow storm, shadow wave, sharpen, shell smash, shift gear, sketch, slack off, sleep talk, snatch, soft boiled, spikes, spiky shield, spit up, splash, stealth rock, sticky web, stockpile, struggle, substitute, sunny day, swallow, swords dance, synthesis, tail glow, tailwind, teleport, toxic spikes, transform, water sport, wide guard, wish, withdraw and work up.
+
+This move cannot be selected by assist, metronome, or sleep talk, nor forced by encore."
+143,sky-attack,flying,140.0,5,90.0,0,physical,,30.0,selected-pokemon,1,"Inflicts regular damage.  User charges for one turn before attacking.  Critical hit chance is one level higher than normal.  Has a 30% chance to make the target flinch.
+
+This move cannot be selected by sleep talk."
+85,thunderbolt,electric,90.0,15,100.0,0,special,,10.0,selected-pokemon,1,Inflicts regular damage.  Has a 10% chance to paralyze the target.
+87,thunder,electric,110.0,10,70.0,0,special,,30.0,selected-pokemon,1,"Inflicts regular damage.  Has a 30% chance to paralyze the target.
+
+During rain dance, this move has 100% accuracy.  It also has a (100 - accuracy)% chance to break through the protection of protect and detect.
+
+During sunny day, this move has 50% accuracy."
+158,hyper-fang,normal,80.0,15,90.0,0,physical,,10.0,selected-pokemon,1,Inflicts regular damage.  Has a 10% chance to make the target flinch.
+162,super-fang,normal,,10,90.0,0,physical,,,selected-pokemon,1,Inflicts typeless damage equal to half the target's remaining HP.
+64,peck,flying,35.0,35,100.0,0,physical,,,selected-pokemon,1,Inflicts regular damage.
+65,drill-peck,flying,80.0,20,100.0,0,physical,,,selected-pokemon,1,Inflicts regular damage.
+35,wrap,normal,15.0,20,90.0,0,physical,,100.0,selected-pokemon,1,"Inflicts regular damage.  For the next 2–5 turns, the target cannot leave the field and is damaged for 1/16 its max HP at the end of each turn.  The user continues to use other moves during this time.  If the user leaves the field, this effect ends.
+
+Has a 3/8 chance each to hit 2 or 3 times, and a 1/8 chance each to hit 4 or 5 times.  Averages to 3 hits per use.
+
+rapid spin cancels this effect."
+51,acid,poison,40.0,30,100.0,0,special,,10.0,all-opponents,1,Inflicts regular damage.  Has a 10% chance to lower the target's Special Defense by one stage.
+103,screech,normal,,40,85.0,0,status,,,selected-pokemon,1,Lowers the target's Defense by two stages.
+137,glare,normal,,30,100.0,0,status,,,selected-pokemon,1,Paralyzes the target.
+157,rock-slide,rock,75.0,10,90.0,0,physical,,30.0,all-opponents,1,Inflicts regular damage.  Has a 30% chance to make the target flinch.
+6,pay-day,normal,40.0,20,100.0,0,physical,,,selected-pokemon,1,"Inflicts regular damage.  After the battle ends, the winner receives five times the user's level in extra money for each time this move was used."
+21,slam,normal,80.0,20,75.0,0,physical,,,selected-pokemon,1,Inflicts regular damage.
+84,thunder-shock,electric,40.0,30,100.0,0,special,,10.0,selected-pokemon,1,Inflicts regular damage.  Has a 10% chance to paralyze the target.
+86,thunder-wave,electric,,20,90.0,0,status,,,selected-pokemon,1,Paralyzes the target.
+113,light-screen,psychic,,30,,0,status,,,users-field,1,"Erects a barrier around the user's side of the field that reduces damage from special attacks by half for five turns.  In double battles, the reduction is 1/3.  Critical hits are not affected by the barrier.
+
+If the user is holding light clay, the barrier lasts for eight turns.
+
+brick break or defog used by an opponent will destroy the barrier."
+154,fury-swipes,normal,18.0,15,80.0,0,physical,,,selected-pokemon,1,"Inflicts regular damage.  Hits 2–5 times in one turn.
+
+Has a 3/8 chance each to hit 2 or 3 times, and a 1/8 chance each to hit 4 or 5 times.  Averages to 3 hits per use."
+24,double-kick,fighting,30.0,30,100.0,0,physical,,,selected-pokemon,1,Inflicts regular damage.  Hits twice in one turn.
+32,horn-drill,normal,,5,30.0,0,physical,,,selected-pokemon,1,"Inflicts damage equal to the target's max HP.  Ignores accuracy and evasion modifiers.  This move's accuracy is 30% plus 1% for each level the user is higher than the target.  If the user is a lower level than the target, this move will fail.
+
+Because this move inflicts a specific and finite amount of damage, endure still prevents the target from fainting.
+
+The effects of lock on, mind reader, and no guard still apply, as long as the user is equal or higher level than the target.  However, they will not give this move a chance to break through detect or protect."
+30,horn-attack,normal,65.0,25,100.0,0,physical,,,selected-pokemon,1,Inflicts regular damage.
+37,thrash,normal,120.0,10,100.0,0,physical,,,random-opponent,1,"Inflicts regular damage.  User is forced to attack with this move for 2–3 turns,selected at random.  After the last hit, the user becomes confused.
+
+safeguard does not protect against the confusion from this move."
+1,pound,normal,40.0,35,100.0,0,physical,,,selected-pokemon,1,Inflicts regular damage.
+3,double-slap,normal,15.0,10,85.0,0,physical,,,selected-pokemon,1,"Inflicts regular damage.  Hits 2–5 times in one turn.
+
+Has a 3/8 chance each to hit 2 or 3 times, and a 1/8 chance each to hit 4 or 5 times.  Averages to 3 hits per use."
+47,sing,normal,,15,55.0,0,status,,,selected-pokemon,1,Puts the target to sleep.
+107,minimize,normal,,10,,0,status,,,user,1,"Raises the user's evasion by two stages.
+
+stomp and steamroller have double power against Pokémon that have used this move since entering the field."
+111,defense-curl,normal,,40,,0,status,,,user,1,"Raises user's Defense by one stage.
+
+After this move is used, the power of ice ball and rollout are doubled until the user leaves the field."
+118,metronome,normal,,10,,0,status,,,user,1,"Selects any move at random and uses it.  Moves the user already knows are not eligible.  Assist, meta, protection, and reflection moves are also not eligible; specifically, assist, chatter, copycat, counter, covet, destiny bond, detect, endure, feint, focus punch, follow me, helping hand, me first, metronome, mimic, mirror coat, mirror move, protect, quick guard, sketch, sleep talk, snatch, struggle, switcheroo, thief, trick, and wide guard will not be selected by this move.
+
+This move cannot be copied by mimic or mirror move, nor selected by assist, metronome, or sleep talk."
+161,tri-attack,normal,80.0,10,100.0,0,special,,20.0,selected-pokemon,1,"Inflicts regular damage.  Has a 20% chance to burn, freeze, or paralyze the target.  One of these effects is selected at random; they do not each have independent chances to occur."
+46,roar,normal,,20,,-6,status,,,selected-pokemon,1,"Switches the target out for another of its trainer's Pokémon selected at random.  Wild battles end immediately.
+
+Doesn't affect Pokémon with suction cups or under the effect of ingrain."
+109,confuse-ray,ghost,,10,100.0,0,status,,,selected-pokemon,1,Confuses the target.
+50,disable,normal,,20,100.0,0,status,,,selected-pokemon,1,"Disables the target's last used move, preventing its use for 4–7 turns, selected at random, or until the target leaves the field.  If the target hasn't used a move since entering the field, if it tried to use a move this turn and failed,  if its last used move has 0 PP remaining, or if it already has a move disabled, this move will fail."
+114,haze,ice,,30,,0,status,,,entire-field,1,"Removes stat, accuracy, and evasion modifiers from every Pokémon on the field.
+
+This does not count as a stat reduction for the purposes of clear body or white smoke."
+141,leech-life,bug,80.0,10,100.0,0,physical,,,selected-pokemon,1,Inflicts regular damage.  Drains half the damage inflicted to heal the user.
+71,absorb,grass,20.0,25,100.0,0,special,,,selected-pokemon,1,Inflicts regular damage.  Drains half the damage inflicted to heal the user.
+80,petal-dance,grass,120.0,10,100.0,0,special,,,random-opponent,1,"Inflicts regular damage.  User is forced to attack with this move for 2–3 turns,selected at random.  After the last hit, the user becomes confused.
+
+safeguard does not protect against the confusion from this move."
+147,spore,grass,,15,100.0,0,status,,,selected-pokemon,1,Puts the target to sleep.
+2,karate-chop,fighting,50.0,25,100.0,0,physical,,,selected-pokemon,1,Inflicts regular damage.  User's critical hit rate is one level higher when using this move.
+67,low-kick,fighting,,20,100.0,0,physical,,,selected-pokemon,1,"Inflicts regular damage.  Power increases with the target's weight in kilograms, to a maximum of 120.
+
+Target's weight | Power
+--------------- | ----:
+Up to 10kg      |    20
+Up to 25kg      |    40
+Up to 50kg      |    60
+Up to 100kg     |    80
+Up to 200kg     |   100
+Above 200kg     |   120
+"
+95,hypnosis,psychic,,20,60.0,0,status,,,selected-pokemon,1,Puts the target to sleep.
+133,amnesia,psychic,,20,,0,status,,,user,1,Raises the user's Special Defense by two stages.
+105,recover,normal,,5,,0,status,,,user,1,Heals the user for half its max HP.
+134,kinesis,psychic,,15,80.0,0,status,,,selected-pokemon,1,Lowers the target's accuracy by one stage.
+112,barrier,psychic,,20,,0,status,,,user,1,Raises the user's Defense by two stages.
+132,constrict,normal,10.0,35,100.0,0,physical,,10.0,selected-pokemon,1,Inflicts regular damage.  Has a 10% chance to lower the target's Speed by one stage.
+88,rock-throw,rock,50.0,15,90.0,0,physical,,,selected-pokemon,1,Inflicts regular damage.
+120,self-destruct,normal,200.0,5,100.0,0,physical,,,all-other-pokemon,1,"User faints, even if the attack fails or misses.  Inflicts regular damage."
+153,explosion,normal,250.0,5,100.0,0,physical,,,all-other-pokemon,1,"User faints, even if the attack fails or misses.  Inflicts regular damage."
+23,stomp,normal,65.0,20,100.0,0,physical,,30.0,selected-pokemon,1,"Inflicts regular damage.  Has a 30% chance to make the target flinch.
+
+Power is doubled against Pokémon that have used minimize since entering the field."
+29,headbutt,normal,70.0,15,100.0,0,physical,,30.0,selected-pokemon,1,Inflicts regular damage.  Has a 30% chance to make the target flinch.
+49,sonic-boom,normal,,20,90.0,0,special,,,selected-pokemon,1,Inflicts exactly 20 damage.
+62,aurora-beam,ice,65.0,20,100.0,0,special,,10.0,selected-pokemon,1,Inflicts regular damage.  Has a 10% chance to lower the target's Attack by one stage.
+124,sludge,poison,65.0,20,100.0,0,special,,30.0,selected-pokemon,1,Inflicts regular damage.  Has a 30% chance to poison the target.
+139,poison-gas,poison,,40,90.0,0,status,,,all-opponents,1,Poisons the target.
+151,acid-armor,poison,,20,,0,status,,,user,1,Raises the user's Defense by two stages.
+128,clamp,water,35.0,15,85.0,0,physical,,100.0,selected-pokemon,1,"Inflicts regular damage.  For the next 2–5 turns, the target cannot leave the field and is damaged for 1/16 its max HP at the end of each turn.  The user continues to use other moves during this time.  If the user leaves the field, this effect ends.
+
+Has a 3/8 chance each to hit 2 or 3 times, and a 1/8 chance each to hit 4 or 5 times.  Averages to 3 hits per use.
+
+rapid spin cancels this effect."
+131,spike-cannon,normal,20.0,15,100.0,0,physical,,,selected-pokemon,1,"Inflicts regular damage.  Hits 2–5 times in one turn.
+
+Has a 3/8 chance each to hit 2 or 3 times, and a 1/8 chance each to hit 4 or 5 times.  Averages to 3 hits per use."
+101,night-shade,ghost,,15,100.0,0,special,,,selected-pokemon,1,"Inflicts damage equal to the user's level.  Type immunity applies, but other type effects are ignored."
+122,lick,ghost,30.0,30,100.0,0,physical,,30.0,selected-pokemon,1,Inflicts regular damage.  Has a 30% chance to paralyze the target.
+138,dream-eater,psychic,100.0,15,100.0,0,special,,,selected-pokemon,1,Fails if not used on a sleeping Pokémon.  Inflicts regular damage.  Drains half the damage inflicted to heal the user.
+20,bind,normal,15.0,20,85.0,0,physical,,100.0,selected-pokemon,1,"Inflicts regular damage.  For the next 2–5 turns, the target cannot leave the field and is damaged for 1/16 its max HP at the end of each turn.  The user continues to use other moves during this time.  If the user leaves the field, this effect ends.
+
+Has a 3/8 chance each to hit 2 or 3 times, and a 1/8 chance each to hit 4 or 5 times.  Averages to 3 hits per use.
+
+rapid spin cancels this effect."
+96,meditate,psychic,,40,,0,status,,,user,1,Raises the user's Attack by one stage.
+11,vice-grip,normal,55.0,30,100.0,0,physical,,,selected-pokemon,1,Inflicts regular damage.
+12,guillotine,normal,,5,30.0,0,physical,,,selected-pokemon,1,"Inflicts damage equal to the target's max HP.  Ignores accuracy and evasion modifiers.  This move's accuracy is 30% plus 1% for each level the user is higher than the target.  If the user is a lower level than the target, this move will fail.
+
+Because this move inflicts a specific and finite amount of damage, endure still prevents the target from fainting.
+
+The effects of lock on, mind reader, and no guard still apply, as long as the user is equal or higher level than the target.  However, they will not give this move a chance to break through detect or protect."
+152,crabhammer,water,100.0,10,90.0,0,physical,,,selected-pokemon,1,Inflicts regular damage.  User's critical hit rate is one level higher when using this move.
+121,egg-bomb,normal,100.0,10,75.0,0,physical,,,selected-pokemon,1,Inflicts regular damage.
+140,barrage,normal,15.0,20,85.0,0,physical,,,selected-pokemon,1,"Inflicts regular damage.  Hits 2–5 times in one turn.
+
+Has a 3/8 chance each to hit 2 or 3 times, and a 1/8 chance each to hit 4 or 5 times.  Averages to 3 hits per use."
+125,bone-club,ground,65.0,20,85.0,0,physical,,10.0,selected-pokemon,1,Inflicts regular damage.  Has a 10% chance to make the target flinch.
+155,bonemerang,ground,50.0,10,90.0,0,physical,,,selected-pokemon,1,Inflicts regular damage.  Hits twice in one turn.
+26,jump-kick,fighting,100.0,10,95.0,0,physical,,,selected-pokemon,1,"Inflicts regular damage. If this move misses, is blocked by protect or detect, or has no effect, the user takes damage equal to half of its max HP rounded down.
+
+This move cannot be used while gravity is in effect."
+27,rolling-kick,fighting,60.0,15,85.0,0,physical,,30.0,selected-pokemon,1,Inflicts regular damage.  Has a 30% chance to make the target flinch.
+136,high-jump-kick,fighting,130.0,10,90.0,0,physical,,,selected-pokemon,1,"Inflicts regular damage. If this move misses, is blocked by protect or detect, or has no effect, the user takes damage equal to half of its max HP rounded down.
+
+This move cannot be used while gravity is in effect."
+4,comet-punch,normal,18.0,15,85.0,0,physical,,,selected-pokemon,1,"Inflicts regular damage.  Hits 2–5 times in one turn.
+
+Has a 3/8 chance each to hit 2 or 3 times, and a 1/8 chance each to hit 4 or 5 times.  Averages to 3 hits per use."
+7,fire-punch,fire,75.0,15,100.0,0,physical,,10.0,selected-pokemon,1,Inflicts regular damage.  Has a 10% chance to burn the target.
+8,ice-punch,ice,75.0,15,100.0,0,physical,,10.0,selected-pokemon,1,Inflicts regular damage.  Has a 10% chance to freeze the target.
+9,thunder-punch,electric,75.0,15,100.0,0,physical,,10.0,selected-pokemon,1,Inflicts regular damage.  Has a 10% chance to paralyze the target.
+108,smokescreen,normal,,20,100.0,0,status,,,selected-pokemon,1,Lowers the target's accuracy by one stage.
+123,smog,poison,30.0,20,70.0,0,special,,40.0,selected-pokemon,1,Inflicts regular damage.  Has a 40% chance to poison the target.
+135,soft-boiled,normal,,5,,0,status,,,user,1,Heals the user for half its max HP.
+146,dizzy-punch,normal,70.0,10,100.0,0,physical,,20.0,selected-pokemon,1,Inflicts regular damage.  Has a 20% chance to confuse the target.
+127,waterfall,water,80.0,15,100.0,0,physical,,20.0,selected-pokemon,1,Inflicts regular damage.  Has a 20% chance to make the target flinch.
+142,lovely-kiss,normal,,10,75.0,0,status,,,selected-pokemon,1,Puts the target to sleep.
+150,splash,normal,,40,,0,status,,,user,1,"Does nothing.
+
+This move cannot be used while gravity is in effect."
+54,mist,ice,,30,,0,status,,,users-field,1,"Pokémon on the user's side of the field are immune to stat-lowering effects for five turns.
+
+guard swap, heart swap, and power swap may still be used.
+
+defog used by an opponent will end this effect."
+144,transform,normal,,10,,0,status,,,selected-pokemon,1,"User copies the target's species, weight, type, ability, calculated stats (except HP), and moves.  Copied moves will all have 5 PP remaining.  IVs are copied for the purposes of hidden power, but stats are not recalculated.
+
+choice band, choice scarf, and choice specs stay in effect, and the user must select a new move.
+
+This move cannot be copied by mirror move, nor forced by encore."
+159,sharpen,normal,,30,,0,status,,,user,1,Raises the user's Attack by one stage.
+160,conversion,normal,,30,,0,status,,,user,1,"User's type changes to the type of one of its moves, selected at random.  hidden power and weather ball are treated as normal.  Only moves with a different type are eligible, and curse is never eligible.  If the user has no suitable moves, this move will fail."
